@@ -52,7 +52,8 @@ simulation-plant-breeding-gs-machine-learning/
 │   ├── 03_phenotypic_blues_blups.R    # Linear mixed models (lme4) for multi-environment BLUEs & BLUPs
 │   ├── 04_model_rrblup_gbup.R         # REML-based rrBLUP CV fold optimization & final GEBV prediction
 │   ├── 05_model_bayesian_A_B_BL.R   # MCMC cross-validation & production fits (BayesA, BayesB, BL)
-│   └── 06_model_machine_learning.R    # Random Forest & SVM hyperparameter tuning and prediction
+│   ├── 06_model_machine_learning.R    # Random Forest & SVM hyperparameter tuning and prediction
+    └── 07_model_comparison_benchmark.R # # Unifies all 6 models' CV curves, peak folds, and TBV accuracy
 ├── functions/
 │   ├── cv_utils.R                 # Custom repeated k-fold CV wrappers for rrBLUP, BGLR, and ML
 │   └── plotting_themes.R          # Publication-ready ggplot2 functions (fold optimization & model comparison)
