@@ -112,7 +112,7 @@ Rscript scripts/01_simulate_breeding_data.R
 Rscript scripts/02_genotype_qc_imputation.R
 Rscript scripts/03_phenotypic_blues_blups.R
 Rscript scripts/04_model_rrblup_gbup.R
-Rscript scripts/05_model_bayesian_alphabet.R
+Rscript scripts/05_model_bayesian_A_B_BL.R
 Rscript scripts/06_model_machine_learning.R
 ```
 
@@ -128,6 +128,6 @@ Rscript scripts/06_model_machine_learning.R
 
 ## Author & Contact
 
-* **GitHub:** [github.com/your-username](https://github.com/your-username)
-* **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-* **Research Focus:** Quantitative Genetics, Genomic Selection, Statistical Genomics, and Computational Plant Breeding.
+* **GitHub:** [github.com/FaridPBBGE](https://github.com/FaridPBBGE)
+* **LinkedIn:** [linkedin.com/in/asm-faridul-islam](www.linkedin.com/in/asm-faridul-islam)
+* **Research Focus:** Plant Breeding & Quantitative Genetics (GWAS, QTL, Genomic Prediction) | Genomics | Bioinformatics | Machine Learning | Population Genetics | Molecular Biology | Crop Improvement | Crop Nutrition & Abiotic Stress.
