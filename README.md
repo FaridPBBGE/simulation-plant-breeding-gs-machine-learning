@@ -51,7 +51,7 @@ simulation-plant-breeding-gs-machine-learning/
 │   ├── 02_genotype_qc_imputation.R    # MAF filtering, 5% missingness imputation, and genotype ID alignment
 │   ├── 03_phenotypic_blues_blups.R    # Linear mixed models (lme4) for multi-environment BLUEs & BLUPs
 │   ├── 04_model_rrblup_gbup.R         # REML-based rrBLUP CV fold optimization & final GEBV prediction
-│   ├── 05_model_bayesian_alphabet.R   # MCMC cross-validation & production fits (BayesA, BayesB, BL)
+│   ├── 05_model_bayesian_A_B_BL.R   # MCMC cross-validation & production fits (BayesA, BayesB, BL)
 │   └── 06_model_machine_learning.R    # Random Forest & SVM hyperparameter tuning and prediction
 ├── functions/
 │   ├── cv_utils.R                 # Custom repeated k-fold CV wrappers for rrBLUP, BGLR, and ML
