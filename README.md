@@ -129,8 +129,8 @@ The full set of diagnostic and fold-optimization plots is saved in `results/figu
 ### Individual Model & Benchmark Figures (`results/figures/`)
 * **Master Benchmark:** [Best-Fold Boxplot](results/figures/07_master_best_fold_boxplot.png) (coming soon)
 * **rrBLUP:** [Line Plot](results/figures/rrblup_fold_optimization_lineplot.png) | [Boxplot](results/figures/rrblup_fold_optimization_boxplot.png)
-* **Bayesian Models:** [Line Plot](results/figures/bayesian_fold_optimization_lineplot.png) | [Boxplot](results/figures/bayesian_fold_optimization_boxplot.png)
-* **Machine Learning (RF & SVM):** [Line Plot](results/figures/ml_fold_optimization_lineplot.png) | [Boxplot](results/figures/ml_fold_optimization_boxplot.png)
+* **Bayesian Models:** 
+* **Machine Learning (RF & SVM):** 
 
 ---
 
