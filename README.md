@@ -123,11 +123,11 @@ Rscript scripts/06_model_machine_learning.R
 
 The full set of diagnostic and fold-optimization plots is saved in `results/figures/`. The headline cross-model benchmark is shown below, with links to the individual model plots.
 
-![Master model comparison across fold splits](results/figures/07_master_model_comparison_lineplot.png)
-*Master line plot comparing predictive ability across fold splits (`k = 2` to `10`) for `rrBLUP`, `BayesA`, `BayesB`, `Bayesian Lasso`, `Random Forest`, and `SVM (RBF)`.*
+![Master model comparison across fold splits](results/figures/07_master_model_comparison_lineplot.png) (coming soon)
+
 
 ### Individual Model & Benchmark Figures (`results/figures/`)
-* **Master Benchmark:** [Best-Fold Boxplot](results/figures/07_master_best_fold_boxplot.png)
+* **Master Benchmark:** [Best-Fold Boxplot](results/figures/07_master_best_fold_boxplot.png) (coming soon)
 * **rrBLUP:** [Line Plot](results/figures/rrblup_fold_optimization_lineplot.png) | [Boxplot](results/figures/rrblup_fold_optimization_boxplot.png)
 * **Bayesian Models:** [Line Plot](results/figures/bayesian_fold_optimization_lineplot.png) | [Boxplot](results/figures/bayesian_fold_optimization_boxplot.png)
 * **Machine Learning (RF & SVM):** [Line Plot](results/figures/ml_fold_optimization_lineplot.png) | [Boxplot](results/figures/ml_fold_optimization_boxplot.png)
