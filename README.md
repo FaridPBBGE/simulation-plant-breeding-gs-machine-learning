@@ -127,10 +127,15 @@ The full set of diagnostic and fold-optimization plots is saved in `results/figu
 
 
 ### Individual Model & Benchmark Figures (`results/figures/`)
-* **Master Benchmark:** [Best-Fold Boxplot](results/figures/07_master_best_fold_boxplot.png) (coming soon)
-* **rrBLUP:** [Line Plot](results/figures/rrblup_fold_optimization_lineplot.png) | [Boxplot](results/figures/rrblup_fold_optimization_boxplot.png)
-* **Bayesian Models:** 
-* **Machine Learning (RF & SVM):** 
+- **Master Benchmark:** [Best-Fold Boxplot](results/figures/07_master_best_fold_boxplot.png) (coming soon)
+- **rrBLUP:** [Line Plot](results/figures/rrblup_fold_optimization_lineplot.png) | [Boxplot](results/figures/rrblup_fold_optimization_boxplot.png)
+- **Bayesian Models:**
+  - **BayesA:** [Line Plot](results/figures/BayesA_fold_optimization_lineplot.png) | [Boxplot](results/figures/BayesA_fold_optimization_boxplot.png)
+  - **BayesB:** [Line Plot](results/figures/BayesB_fold_optimization_lineplot.png) | [Boxplot](results/figures/BayesB_fold_optimization_boxplot.png)
+  - **Bayesian Lasso (BL):** [Line Plot](results/figures/BayesBL_fold_optimization_lineplot.png) | [Boxplot](results/figures/BayesBL_fold_optimization_boxplot.png)
+- **Machine Learning:**
+  - **Random Forest (RF):** [Line Plot](results/figures/rf_fold_optimization_lineplot.png) | [Boxplot](results/figures/rf_fold_optimization_boxplot.png) (coming soon)
+  - **SVM (RBF):** [Line Plot](results/figures/svm_rbf_fold_optimization_lineplot.png) | [Boxplot](results/figures/svm_rbf_fold_optimization_boxplot.png) (coming soon)
 
 ---
 
